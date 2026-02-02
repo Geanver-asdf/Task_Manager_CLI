@@ -14,7 +14,7 @@ public class TaskTest {
                 1,
                 "Buy milk",
                 TaskStatus.TODO,
-                LocalDateTime.of(2026, 1, 20, 12, 0)
+                LocalDateTime.of(2024, 12, 14, 12, 0)
         );
 
         String line = original.toStorageLine();
@@ -32,7 +32,7 @@ public class TaskTest {
                 5,
                 "Title with | pipe and \\ slash",
                 TaskStatus.TODO,
-                LocalDateTime.of(2026, 1, 20, 12, 0)
+                LocalDateTime.of(2024, 12, 14, 12, 0)
         );
 
         String stored = original.toStorageLine();

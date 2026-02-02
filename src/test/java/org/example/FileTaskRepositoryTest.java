@@ -19,7 +19,7 @@ public class FileTaskRepositoryTest {
         Path file = tempDir.resolve("tasks.txt");
         TaskRepository repo = new FileTaskRepository(file.toString());
 
-        Task t = new Task(1, "Hello", TaskStatus.TODO, LocalDateTime.of(2026, 1, 20, 12, 0));
+        Task t = new Task(1, "Hello", TaskStatus.TODO, LocalDateTime.of(2024, 12, 14, 12, 0));
         repo.upsert(t);
 
         Task restored = repo.findById(1).orElseThrow();
