@@ -1,6 +1,6 @@
 package org.example;
 
-public class afMain {
+public class Main {
     public static void main(String[] args) {
         TaskRepository repo = new FileTaskRepository("data/tasks.txt");
         TaskService service = new TaskService(repo);
